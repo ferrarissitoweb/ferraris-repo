@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -60,7 +60,7 @@ export function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-red-600 selection:text-white">
+    <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-red-600 selection:text-white overflow-x-hidden">
       {/* Header */}
       <Header activeSection={activeSection} onNavigate={handleNavigate} />
 
